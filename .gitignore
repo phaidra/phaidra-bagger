@@ -5,3 +5,5 @@ PhaidraBagger.json
 lib/phaidra_directory/Phaidra/Directory/Univie.pm
 data
 public/thumbnails
+config.bat
+node_modules
